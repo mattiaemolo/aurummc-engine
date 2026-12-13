@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social.png" alt="AurumMC — Engine & Server (BMC Bridge) banner" width="100%">
+  <img src="assets/hero.webp" alt="In-game screenshot of an AurumMC world built for the Bridge-powered server" width="100%">
 </p>
 
 # AurumMC — Engine & Server (BMC Bridge)
@@ -31,10 +31,6 @@ The server runs on Youer, so NeoForge mods and Bukkit plugins load together. Van
 
 - Languages: Java
 - Tools: NeoForge, Youer, Bukkit, Gradle, ViaProxy, Geyser, ASM
-
-## Previews
-
-![AurumMC world on the Bridge-powered server](previews/cover.webp)
 
 ## Notes
 
